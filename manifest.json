@@ -1,0 +1,9 @@
+{
+  "id": "horizon-orbit",
+  "name": "Horizon Orbit",
+  "version": "1.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Lokale sterrenkaart voor de paperportefeuille van Project Horizon.",
+  "author": "Project Horizon",
+  "isDesktopOnly": true
+}
